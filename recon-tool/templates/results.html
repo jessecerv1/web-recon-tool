@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head><title>Recon Results</title></head>
+<body style="font-family: sans-serif; max-width: 900px; margin: 50px auto;">
+    <h1>Results for {{ url }}</h1>
+
+    <h2>AI Summary</h2>
+    <p style="background:#f0f0f0; padding:15px; border-radius:5px;">{{ ai_summary }}</p>
+
+    <h2>Headers</h2>
+    <pre>{{ findings.headers }}</pre>
+
+    <h2>Robots.txt / Sitemap</h2>
+    <pre>{{ findings.robots_sitemap }}</pre>
+
+    <h2>Exposed Files Found</h2>
+    <pre>{{ findings.exposed_files }}</pre>
+
+    <h2>Page Info</h2>
+    <pre>{{ findings.page_info }}</pre>
+
+    <a href="/">Scan another</a>
+</body>
+</html>
